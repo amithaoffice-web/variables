@@ -5,6 +5,6 @@ print(y)
 
 codingal="codingal"
 print("codingal")
-name=("enter your name")
+name= input ("enter your name")
 
-print("/nwelcome to codingal")
+print("/nhelo",name,"/nwelcome to codingal")
